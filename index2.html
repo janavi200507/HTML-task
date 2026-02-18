@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Displaying Data and Assets</title>
+</head>
+<body>
+
+    <h1>Displaying Data and Assets</h1>
+
+    <!-- Image with alt, width, and height -->
+    <h2>Basic Image</h2>
+    <img src="https://via.placeholder.com/300"
+         alt="Placeholder sample image"
+         width="300"
+         height="200">
+
+    <!-- Figure and Figcaption -->
+    <h2>Figure with Caption</h2>
+    <figure>
+        <img src="https://via.placeholder.com/250"
+             alt="Sample landscape placeholder"
+             width="250"
+             height="150">
+        <figcaption>This is a sample placeholder image with a description.</figcaption>
+    </figure>
+
+    <!-- Responsive Picture Element -->
+    <h2>Responsive Picture</h2>
+    <picture>
+        <source media="(min-width: 800px)" srcset="https://via.placeholder.com/600">
+        <source media="(min-width: 400px)" srcset="https://via.placeholder.com/400">
+        <img src="https://via.placeholder.com/300" alt="Responsive placeholder image">
+    </picture>
+
+    <!-- Basic Table -->
+    <h2>Basic Table</h2>
+    <table border="1">
+        <caption>Sample 3x3 Table</caption>
+        <thead>
+            <tr>
+                <th>Column 1</th>
+                <th>Column 2</th>
+                <th>Column 3</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Rowspan (2 rows)</td>
+                <td>Row 1, Col 2</td>
+                <td>Row 1, Col 3</td>
+            </tr>
+            <tr>
+                <td colspan="2">Colspan (2 columns)</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Table Footer</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <!-- Weekly Schedule Table -->
+    <h2 id="schedule">Weekly Schedule</h2>
+
+    <!-- Internal Navigation Links -->
+    <ul>
+        <li><a href="#monday">Go to Monday</a></li>
+        <li><a href="#wednesday">Go to Wednesday</a></li>
+        <li><a href="#friday">Go to Friday</a></li>
+    </ul>
+
+    <table border="1">
+        <caption>My Weekly Schedule</caption>
+        <thead>
+            <tr>
+                <th>Day</th>
+                <th>Activity</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr id="monday">
+                <td style="background-image: url('https://via.placeholder.com/50');">
+                    Monday
+                </td>
+                <td>Study HTML</td>
+                <td>9 AM</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td>Exercise</td>
+                <td>7 AM</td>
+            </tr>
+            <tr id="wednesday">
+                <td>Wednesday</td>
+                <td>Work on Project</td>
+                <td>3 PM</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>Read Book</td>
+                <td>6 PM</td>
+            </tr>
+            <tr id="friday">
+                <td>Friday</td>
+                <td>Review Code</td>
+                <td>5 PM</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">End of Weekly Schedule</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <!-- YouTube Embed -->
+    <h2>YouTube Video</h2>
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+        title="YouTube video player"
+        frameborder="0"
+        allowfullscreen>
+    </iframe>
+
+    <!-- Google Map Embed -->
+    <h2>Google Map</h2>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086!2d-122.4194!3d37.7749"
+        width="600"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+
+    <!-- Audio Player -->
+    <h2>Audio Player</h2>
+    <audio controls>
+        <source src="sample-audio.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Video Player with Poster -->
+    <h2>Video Player</h2>
+    <video width="400" controls poster="https://via.placeholder.com/400x250">
+        <source src="sample-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Inline SVG -->
+    <h2>Inline SVG</h2>
+    <svg width="200" height="200">
+        <circle cx="100" cy="100" r="80" stroke="black" stroke-width="3" fill="lightblue" />
+    </svg>
+
+</body>
+</html>

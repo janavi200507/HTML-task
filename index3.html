@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Interaction Form</title>
+</head>
+<body>
+
+    <h1>User Interaction Form</h1>
+
+    <form action="#" method="post">
+
+        <!-- Personal Information Fieldset -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <!-- First Name -->
+            <label for="firstname">First Name:</label>
+            <input type="text" id="firstname" name="firstname"
+                   placeholder="Enter your first name"
+                   value="John"
+                   required>
+            <br><br>
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="example@email.com"
+                   required>
+            <br><br>
+
+            <!-- Password -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <br><br>
+
+            <!-- Number Input -->
+            <label for="age">Age (18-60):</label>
+            <input type="number" id="age" name="age" min="18" max="60">
+            <br><br>
+
+            <!-- Date Picker -->
+            <label for="birthdate">Birthdate:</label>
+            <input type="date" id="birthdate" name="birthdate">
+            <br><br>
+
+            <!-- Color Picker -->
+            <label for="favcolor">Favorite Color:</label>
+            <input type="color" id="favcolor" name="favcolor">
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <!-- Preferences Fieldset -->
+        <fieldset>
+            <legend>Preferences</legend>
+
+            <!-- Radio Buttons -->
+            <p>Choose your gender:</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Other</label>
+
+            <br><br>
+
+            <!-- Checkboxes -->
+            <p>Select your hobbies:</p>
+            <input type="checkbox" id="reading" name="hobby" value="reading">
+            <label for="reading">Reading</label>
+
+            <input type="checkbox" id="sports" name="hobby" value="sports">
+            <label for="sports">Sports</label>
+
+            <input type="checkbox" id="music" name="hobby" value="music">
+            <label for="music">Music</label>
+
+            <br><br>
+
+            <!-- Dropdown -->
+            <label for="country">Select your country:</label>
+            <select id="country" name="country">
+                <option value="">--Choose--</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="canada">Canada</option>
+            </select>
+
+            <br><br>
+
+            <!-- Datalist -->
+            <label for="browser">Choose a browser:</label>
+            <input list="browsers" id="browser" name="browser">
+            <datalist id="browsers">
+                <option value="Chrome">
+                <option value="Firefox">
+                <option value="Edge">
+                <option value="Safari">
+            </datalist>
+
+            <br><br>
+
+            <!-- Range Slider -->
+            <label for="volume">Volume:</label>
+            <input type="range" id="volume" name="volume" min="0" max="100">
+
+            <br><br>
+
+            <!-- Textarea -->
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="40"
+                      placeholder="Write your message here..."></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <!-- File Upload -->
+        <label for="fileupload">Upload a file:</label>
+        <input type="file" id="fileupload" name="fileupload">
+        <br><br>
+
+        <!-- Search Bar -->
+        <label for="search">Search:</label>
+        <input type="search" id="search" name="search" placeholder="Search here...">
+        <br><br>
+
+        <!-- Disabled Input -->
+        <label for="disabledField">Disabled Field:</label>
+        <input type="text" id="disabledField" value="Cannot edit this" disabled>
+        <br><br>
+
+        <!-- Readonly Input -->
+        <label for="readonlyField">Readonly Field:</label>
+        <input type="text" id="readonlyField" value="Read only text" readonly>
+        <br><br>
+
+        <!-- Hidden Input -->
+        <input type="hidden" name="userid" value="12345">
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
